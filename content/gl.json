@@ -1,0 +1,108 @@
+{
+  "language_name": "Galego",
+  "og_locale": "gl_ES",
+  "badge": "app-store-en.svg",
+  "badge_alt": "Download on the App Store",
+  "skip": "Ir ao contido",
+  "nav_label": "Sitio",
+  "language_label": "Idioma",
+  "support": "Axuda",
+  "privacy": "Privacidade",
+  "home_label": "iTrans-Coruña, inicio",
+  "title": "iTrans-Coruña · Autobuses da Coruña en directo",
+  "description": "Os próximos autobuses urbanos das túas paradas da Coruña, en directo, nada máis abrir a app. Para iPhone, en galego, castelán e inglés.",
+  "privacy_title": "Política de privacidade · iTrans-Coruña",
+  "privacy_description": "Que fan iTrans-Coruña e este sitio web coa túa información.",
+  "support_title": "Axuda · iTrans-Coruña",
+  "support_description": "Axuda con iTrans-Coruña, a app dos autobuses da Coruña en directo, e como contactar.",
+  "eyebrow": "A Coruña · Autobuses en directo",
+  "headline": "Cando chega o meu autobús?",
+  "lead": "iTrans-Coruña móstrache os próximos autobuses das túas paradas nada máis abrila, en directo desde o servizo de autobuses urbanos.",
+  "price_note": "De balde para iPhone. Os avisos e os widgets son compras únicas opcionais.",
+  "qr_caption": "Escanéao coa cámara do iPhone para conseguir a app.",
+  "qr_alt": "Código QR que abre iTrans-Coruña no App Store",
+  "hero_alt": "O panel da parada Pza. de Ourense: o próximo autobús de cada liña, o seu destino e os minutos que faltan.",
+  "features": [
+    {
+      "label": "As túas paradas, o primeiro",
+      "heading": "As túas paradas, nada máis abrila",
+      "points": [
+        "Garda as paradas que usas: abren a app, cada unha cos seus próximos autobuses.",
+        "As paradas próximas, cos seus autobuses, esteas onde esteas na cidade.",
+        "Atopa calquera parada polo seu número, o seu nome ou unha liña."
+      ],
+      "shots": [
+        [
+          "01-stops",
+          "A lapela Paradas: tres paradas gardadas cos seus próximos autobuses, e as paradas próximas."
+        ]
+      ]
+    },
+    {
+      "label": "Todas as paradas e todas as liñas",
+      "heading": "Toda a rede, en directo",
+      "points": [
+        "Un panel para cada parada, cos autobuses que están chegando e os que veñen de camiño, e a que distancia están.",
+        "O percorrido de cada liña nos dous sentidos, cos seus autobuses en directo.",
+        "Un mapa con todas as paradas: escolle unha para ver os seus próximos autobuses e o camiño a pé ata ela, cos autobuses que aínda podes coller."
+      ],
+      "shots": [
+        [
+          "03-line-map",
+          "A liña 5 debuxada no mapa da Coruña, cos seus autobuses ao longo do percorrido."
+        ],
+        [
+          "04-walk",
+          "O camiño a pé ata unha parada, a seis minutos, cos autobuses que aínda podes coller."
+        ]
+      ]
+    },
+    {
+      "label": "Avisos e widgets",
+      "heading": "Sae da casa a tempo",
+      "points": [
+        "Avisos de chegada: toca a campá dunha liña e recibe un aviso uns minutos antes de que chegue o seu próximo autobús, cunha conta atrás na pantalla de bloqueo e na Dynamic Island.",
+        "Widgets: segue unha liña nunha parada e mira os seus próximos autobuses na pantalla de inicio, en tamaño pequeno, mediano ou grande."
+      ],
+      "note": "Cada un é unha compra única. Se mercaches a versión completa de iTrans-Coruña 1, xa tes os dous.",
+      "shots": [
+        [
+          "05-line-sheet",
+          "Unha liña nunha parada, cos seus próximos autobuses e os botóns para seguila e recibir avisos."
+        ],
+        [
+          "06-lines",
+          "A lapela Liñas: todas as liñas urbanas, coa súa orixe e o seu destino."
+        ]
+      ]
+    }
+  ],
+  "everyone_label": "Para todo o mundo",
+  "everyone_heading": "Pensada para lerse dunha ollada",
+  "everyone": [
+    [
+      "En todos os teus dispositivos",
+      "As túas paradas gardadas sincronízanse con iCloud."
+    ],
+    [
+      "Fácil de ler",
+      "Texto grande e claro, modo escuro, tamaños de texto máis grandes e VoiceOver."
+    ],
+    [
+      "Tres idiomas",
+      "Galego, castelán e inglés."
+    ],
+    [
+      "Nada polo medio",
+      "Sen anuncios e sen contas."
+    ]
+  ],
+  "times_note": "Os tempos son as estimacións do servizo de autobuses urbanos da Coruña: o tráfico ou un cambio de autobús poden facer que chegue antes ou despois do indicado.",
+  "cta_heading": "Consegue iTrans-Coruña",
+  "cta_text": "O teu próximo autobús, antes de saír da casa.",
+  "independent": "iTrans-Coruña é unha app independente. Non está vinculada á empresa de autobuses nin ao Concello da Coruña.",
+  "trademarks": "Apple, o logotipo de Apple, iPhone e App Store son marcas comerciais de Apple Inc.",
+  "not_found_title": "Páxina non atopada",
+  "not_found_text": "Esta páxina non existe ou cambiou de sitio.",
+  "not_found_link": "Ir á páxina de inicio"
+}

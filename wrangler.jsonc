@@ -1,0 +1,11 @@
+// Deploys public/ as a Worker with static assets (Cloudflare's Workers & Pages). There is no Worker code:
+// Cloudflare serves the files and applies public/_headers and public/_redirects.
+{
+  "name": "itrans-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

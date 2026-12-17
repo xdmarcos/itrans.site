@@ -1,0 +1,108 @@
+{
+  "language_name": "English",
+  "og_locale": "en_GB",
+  "badge": "app-store-en.svg",
+  "badge_alt": "Download on the App Store",
+  "skip": "Skip to content",
+  "nav_label": "Site",
+  "language_label": "Language",
+  "support": "Support",
+  "privacy": "Privacy",
+  "home_label": "iTrans-Coruña, home",
+  "title": "iTrans-Coruña · Live bus times for A Coruña",
+  "description": "The next city buses at your stops in A Coruña, live, as soon as you open the app. For iPhone, in English, Spanish and Galician.",
+  "privacy_title": "Privacy policy · iTrans-Coruña",
+  "privacy_description": "What iTrans-Coruña and this website do with your information.",
+  "support_title": "Support · iTrans-Coruña",
+  "support_description": "Help with iTrans-Coruña, the live bus times app for A Coruña, and how to get in touch.",
+  "eyebrow": "A Coruña · Live bus times",
+  "headline": "When is my bus coming?",
+  "lead": "iTrans-Coruña shows the next buses at your stops as soon as you open it, live from the city bus service.",
+  "price_note": "Free for iPhone. Alerts and widgets are optional one-time purchases.",
+  "qr_caption": "Scan with your iPhone's camera to get the app.",
+  "qr_alt": "QR code that opens iTrans-Coruña on the App Store",
+  "hero_alt": "The board of the Pza. de Ourense stop: each line's next bus, its destination and minutes away.",
+  "features": [
+    {
+      "label": "Your stops first",
+      "heading": "Your stops, the moment you open it",
+      "points": [
+        "Save the stops you use: they open the app, each with its next buses.",
+        "The stops near you, with their buses, wherever you are in the city.",
+        "Find any stop by its number, its name or a line."
+      ],
+      "shots": [
+        [
+          "01-stops",
+          "The Stops tab: three saved stops with their next buses, and the stops nearby."
+        ]
+      ]
+    },
+    {
+      "label": "Every stop and every line",
+      "heading": "The whole network, live",
+      "points": [
+        "A board for each stop, with the buses here now and those on their way, and how far away they are.",
+        "Each line's route in both directions, with its buses live along it.",
+        "A map of every stop: pick one to see its next buses and the walking route there, with the buses you can still catch."
+      ],
+      "shots": [
+        [
+          "03-line-map",
+          "Line 5 drawn on the map of A Coruña, with its buses along the route."
+        ],
+        [
+          "04-walk",
+          "The walking route to a stop, six minutes away, with the buses you can still catch."
+        ]
+      ]
+    },
+    {
+      "label": "Alerts and widgets",
+      "heading": "Know when to leave",
+      "points": [
+        "Arrival alerts: tap the bell on a line and be told a few minutes before its next bus comes, with a countdown on the Lock Screen and in the Dynamic Island.",
+        "Widgets: follow a line at a stop and see its next buses on your Home Screen, in small, medium or large."
+      ],
+      "note": "Each is a one-time purchase. If you bought the full version of iTrans-Coruña 1, you already have both.",
+      "shots": [
+        [
+          "05-line-sheet",
+          "A line at a stop, with its next buses and the buttons to follow it and to be alerted."
+        ],
+        [
+          "06-lines",
+          "The Lines tab: every city bus line with where it starts and ends."
+        ]
+      ]
+    }
+  ],
+  "everyone_label": "For everyone",
+  "everyone_heading": "Made to be read at a glance",
+  "everyone": [
+    [
+      "On all your devices",
+      "Your saved stops sync through iCloud."
+    ],
+    [
+      "Easy to read",
+      "Large, clear text, Dark Mode, larger text sizes and VoiceOver."
+    ],
+    [
+      "Three languages",
+      "English, Spanish and Galician."
+    ],
+    [
+      "Nothing in the way",
+      "No ads and no account."
+    ]
+  ],
+  "times_note": "Times are the estimates of A Coruña's city bus service: traffic or a change of bus can make a bus come earlier or later than shown.",
+  "cta_heading": "Get iTrans-Coruña",
+  "cta_text": "Your next bus, before you leave home.",
+  "independent": "iTrans-Coruña is an independent app. It is not affiliated with the bus operator or with the City Council of A Coruña.",
+  "trademarks": "Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc.",
+  "not_found_title": "Page not found",
+  "not_found_text": "This page doesn't exist, or has moved.",
+  "not_found_link": "Go to the home page"
+}

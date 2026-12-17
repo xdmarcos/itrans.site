@@ -1,0 +1,582 @@
+/* itrans.site: the app's Atlántico look on the web.
+   Colours are the app's own tokens (DesignSystem/Tokens/Theme.swift), with its dark and high-contrast versions.
+   One accent: navy in light, sky in dark. Beacon orange only marks "live", as in the app.
+   Shape rule: cards and the QR card 16px, pills for the language switcher, screenshots keep the iPhone's corner. */
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/AtkinsonHyperlegibleNext-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/AtkinsonHyperlegibleNext-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --page: #f3f7fa;
+  --surface: #ffffff;
+  --text: #0b1f2e;
+  --text-secondary: #35505f;
+  --accent: #0a3a5c;
+  --header: #0a3a5c;
+  --on-header: #ffffff;
+  --on-header-secondary: #cfe0ea;
+  --separator: #d3e1ea;
+  --beacon: #ff8a3d;
+  --bezel: #0b1f2e;
+  --focus: #ff8a3d;
+  --radius-card: 16px;
+  --wrap: 72rem;
+  --shadow-screen: 0 28px 60px rgb(6 20 31 / 0.28);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #06141f;
+    --surface: #0e2231;
+    --text: #eaf3f9;
+    --text-secondary: #a9c1d1;
+    --accent: #7cc4e8;
+    --header: #0e2231;
+    --on-header: #eaf3f9;
+    --on-header-secondary: #a9c1d1;
+    --separator: #1d3547;
+    --bezel: #000000;
+    --shadow-screen: 0 28px 60px rgb(0 0 0 / 0.5);
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --page: #ffffff;
+    --text: #000000;
+    --text-secondary: #1f3442;
+    --accent: #072b45;
+    --header: #072b45;
+    --separator: #8ca6b5;
+  }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --page: #000000;
+    --surface: #0b1a26;
+    --text: #ffffff;
+    --text-secondary: #d3e2ec;
+    --accent: #a6d8f0;
+    --header: #0b1a26;
+    --on-header: #ffffff;
+    --on-header-secondary: #d3e2ec;
+    --separator: #4a6578;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 400 1.0625rem/1.55 "Atkinson Hyperlegible Next", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.wrap {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+/* The navy header, as on the app's screens. */
+
+.masthead {
+  background: var(--header) url("motif.svg") center / cover no-repeat;
+  color: var(--on-header);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-right: auto;
+  color: var(--on-header);
+  font-weight: 700;
+  font-size: 1.125rem;
+  text-decoration: none;
+}
+
+.brand img {
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.25);
+}
+
+.links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.links a,
+.languages a {
+  color: var(--on-header);
+  text-decoration: none;
+}
+
+.links a:hover,
+.links a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+.languages {
+  display: flex;
+  padding: 3px;
+  border: 1px solid rgb(255 255 255 / 0.3);
+  border-radius: 999px;
+}
+
+.languages a {
+  min-width: 2.75rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.languages a[aria-current="true"] {
+  background: var(--on-header);
+  color: var(--header);
+}
+
+.languages a:not([aria-current]):hover {
+  background: rgb(255 255 255 / 0.12);
+}
+
+/* Hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: start;
+  gap: 2rem 4rem;
+  padding-top: 3.5rem;
+}
+
+.eyebrow,
+.label {
+  margin: 0 0 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--on-header-secondary);
+}
+
+.live {
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 50%;
+  background: var(--beacon);
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+}
+
+.lead {
+  max-width: 34rem;
+  margin: 0 0 2rem;
+  font-size: clamp(1.125rem, 1.6vw, 1.3125rem);
+  color: var(--on-header-secondary);
+}
+
+.download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+}
+
+.badge {
+  display: inline-block;
+  line-height: 0;
+  border-radius: 10px;
+}
+
+.qr {
+  display: none;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.75rem 1.25rem 0.75rem 0.75rem;
+  border-radius: var(--radius-card);
+  background: #ffffff;
+  color: #35505f;
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+.qr figcaption {
+  max-width: 12rem;
+}
+
+/* A phone needs a camera to scan the code: show it only on larger screens. */
+@media (min-width: 60rem) and (hover: hover) {
+  .qr {
+    display: flex;
+  }
+}
+
+.price {
+  margin: 1.25rem 0 0;
+  font-size: 0.9375rem;
+  color: var(--on-header-secondary);
+}
+
+.hero-screen {
+  display: flex;
+  justify-content: center;
+  margin-bottom: -9rem;
+}
+
+/* Screenshots: the iPhone's own corner (12.5% of the width) and a thin bezel, so a screen's navy header
+   stands apart from the site's. */
+.screen {
+  display: block;
+  width: 100%;
+  border-radius: 12.5% / 5.75%;
+  box-shadow: 0 0 0 6px var(--bezel), 0 0 0 7px rgb(255 255 255 / 0.16), var(--shadow-screen);
+}
+
+.hero-screen .screen {
+  max-width: 19rem;
+}
+
+/* Features */
+
+.home main {
+  padding-top: 7rem;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 3rem 5rem;
+  padding: 4rem 0;
+}
+
+.feature.flip .feature-text {
+  order: 2;
+}
+
+.label {
+  color: var(--text-secondary);
+}
+
+.feature h2,
+.everyone h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+}
+
+.feature ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.feature li {
+  position: relative;
+  margin: 0 0 0.9rem;
+  padding-left: 1.75rem;
+}
+
+/* The route plate's clipped corner, as a bullet. */
+.feature li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.45em;
+  width: 0.8rem;
+  height: 0.65rem;
+  background: var(--accent);
+  border-radius: 2px;
+  clip-path: polygon(0 0, 70% 0, 100% 35%, 100% 100%, 0 100%);
+}
+
+.note {
+  margin: 1.25rem 0 0;
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+.screens {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0.5rem 0 3.5rem;
+}
+
+.screens .screen {
+  flex: 0 1 16rem;
+  min-width: 0;
+}
+
+.screens .screen:nth-child(2) {
+  transform: translateY(3rem);
+}
+
+.everyone {
+  padding: 4rem 0 5rem;
+}
+
+.everyone ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.everyone li {
+  padding: 1.25rem 1.25rem 1.35rem;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+}
+
+.everyone strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 1.125rem;
+}
+
+.everyone span {
+  color: var(--text-secondary);
+}
+
+.everyone .note {
+  max-width: 44rem;
+  margin-top: 2rem;
+}
+
+/* The closing download band. */
+
+.cta {
+  padding: 4.5rem 0;
+  background: var(--header) url("motif.svg") center / cover no-repeat;
+  color: var(--on-header);
+}
+
+.cta h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+}
+
+/* Footer */
+
+.footer {
+  padding: 2.5rem 0 3rem;
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+.footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.footer nav a {
+  font-weight: 700;
+}
+
+.footer p {
+  max-width: 44rem;
+  margin: 0 0 0.4rem;
+}
+
+/* Privacy and support */
+
+.prose {
+  max-width: 46rem;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.prose h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+}
+
+.prose h2 {
+  margin: 2.5rem 0 0.6rem;
+  font-size: 1.375rem;
+}
+
+.prose h3 {
+  margin: 1.75rem 0 0.4rem;
+  font-size: 1.125rem;
+}
+
+.prose p,
+.prose li {
+  max-width: 42rem;
+}
+
+.prose ul {
+  padding-left: 1.25rem;
+}
+
+.prose .updated {
+  color: var(--text-secondary);
+}
+
+.prose .contact {
+  margin: 1.5rem 0;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+}
+
+.not-found section + section {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--separator);
+}
+
+/* Narrow screens */
+
+@media (max-width: 52rem) {
+  .hero,
+  .feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero {
+    padding-top: 2rem;
+  }
+
+  .hero-screen {
+    margin-bottom: -7rem;
+  }
+
+  .hero-screen .screen {
+    max-width: 15rem;
+  }
+
+  .home main {
+    padding-top: 8rem;
+  }
+
+  .feature {
+    padding: 3rem 0;
+  }
+
+  .feature.flip .feature-text {
+    order: 0;
+  }
+
+  .screens {
+    gap: 1.25rem;
+  }
+
+  .screens .screen {
+    flex-basis: 12.5rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .bar .links {
+    display: none;
+  }
+
+  .screens .screen:nth-child(2) {
+    transform: translateY(2rem);
+  }
+}
