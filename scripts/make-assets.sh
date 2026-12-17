@@ -11,7 +11,8 @@ APP="$(cd "${1:-$SITE/../iTransCO-27}" && pwd)"
 ASSETS="$SITE/public/assets"
 ICON="$APP/iTransCO/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
 FONT="$APP/Packages/iTransKit/Sources/DesignSystem/Resources/Fonts/AtkinsonHyperlegibleNext-Bold.ttf"
-SHOTS="$APP/docs/app-store/screenshots"
+# The app repo saves screenshots per device; the site uses the largest iPhone's, set SHOTS_DEVICE for another.
+SHOTS="$APP/docs/app-store/screenshots/${SHOTS_DEVICE:-iphone-18-pro-max}"
 SCREEN_WIDTH=640      # Screenshots show at up to 320 CSS px: twice that for sharp screens.
 WEBP_QUALITY=82
 ICON_SIZE=256         # Shown at up to 112 CSS px.
