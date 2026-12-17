@@ -36,5 +36,3 @@ The fonts are Atkinson Hyperlegible Next (SIL Open Font License, `public/assets/
 | Support URL | `https://itrans.site/support/` | `https://itrans.site/es/support/` | `https://itrans.site/gl/support/` |
 | Marketing URL | `https://itrans.site/` | `https://itrans.site/es/` | `https://itrans.site/gl/` |
 | Privacy policy URL | `https://itrans.site/privacy/` | `https://itrans.site/es/privacy/` | `https://itrans.site/gl/privacy/` |
-
-Put the site online before entering these: App Review opens them.
