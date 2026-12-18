@@ -1,12 +1,12 @@
 # itrans.site
 
-The website of iTrans-Coruña, the live bus times app for A Coruña: a landing page with the App Store download and its QR code, the privacy policy and the support page, in English, Spanish and Galician. It's a static site served by Cloudflare (Workers & Pages).
+The website of iTrans-Coruña, the live bus times app for A Coruña: a landing page with the App Store download and its QR code, the privacy policy and the support page, in Spanish, Galician and English. It's a static site served by Cloudflare (Workers & Pages).
 
-| Page | English | Spanish | Galician |
+| Page | Spanish | Galician | English |
 |---|---|---|---|
-| Landing | `/` | `/es/` | `/gl/` |
-| Privacy policy | `/privacy/` | `/es/privacy/` | `/gl/privacy/` |
-| Support | `/support/` | `/es/support/` | `/gl/support/` |
+| Landing | `/` | `/gl/` | `/en/` |
+| Privacy policy | `/privacy/` | `/gl/privacy/` | `/en/privacy/` |
+| Support | `/support/` | `/gl/support/` | `/en/support/` |
 | App Store (short link in the QR code) | `/get` | | |
 
 ## How it's made
@@ -33,6 +33,6 @@ The fonts are Atkinson Hyperlegible Next (SIL Open Font License, `public/assets/
 
 | Field | English | Spanish | Galician |
 |---|---|---|---|
-| Support URL | `https://itrans.site/support/` | `https://itrans.site/es/support/` | `https://itrans.site/gl/support/` |
-| Marketing URL | `https://itrans.site/` | `https://itrans.site/es/` | `https://itrans.site/gl/` |
-| Privacy policy URL | `https://itrans.site/privacy/` | `https://itrans.site/es/privacy/` | `https://itrans.site/gl/privacy/` |
+| Support URL | `https://itrans.site/en/support/` | `https://itrans.site/support/` | `https://itrans.site/gl/support/` |
+| Marketing URL | `https://itrans.site/en/` | `https://itrans.site/` | `https://itrans.site/gl/` |
+| Privacy policy URL | `https://itrans.site/en/privacy/` | `https://itrans.site/privacy/` | `https://itrans.site/gl/privacy/` |

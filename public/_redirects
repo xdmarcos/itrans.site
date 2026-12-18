@@ -1,3 +1,6 @@
 # The QR code and short links open the app's App Store page.
 /get https://apps.apple.com/app/id1071707442 302
 /app https://apps.apple.com/app/id1071707442 302
+# Spanish moved from /es/ to the root: links shared before keep working.
+/es / 301
+/es/* /:splat 301

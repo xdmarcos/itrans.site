@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds itrans.site into public/: the landing, privacy and support pages in English, Spanish and Galician.
+"""Builds itrans.site into public/: the landing, privacy and support pages in Spanish, Galician and English.
 
 The words live in content/: <language>.json for the landing page and the shared parts, and
 <language>/privacy.html and <language>/support.html for those pages' text. The images in
@@ -25,10 +25,10 @@ APP_STORE = f"https://apps.apple.com/app/id{APP_ID}"
 SUPPORT_EMAIL = "support@itrans.site"
 COPYRIGHT = "© 2026 Marcos Gonzalez"
 THEME_COLOR = "#0A3A5C"
-LANGUAGES = ["en", "es", "gl"]
-DEFAULT_LANGUAGE = "en"
+LANGUAGES = ["es", "gl", "en"]
+DEFAULT_LANGUAGE = "es"
 SHORT_NAMES = {"en": "EN", "es": "ES", "gl": "GL"}
-# Each page's path below the language's folder; the English pages sit at the root.
+# Each page's path below the language's folder; the Spanish pages sit at the root.
 PAGES = {"home": "", "privacy": "privacy/", "support": "support/"}
 
 
@@ -288,6 +288,9 @@ def outputs():
         "# The QR code and short links open the app's App Store page.\n"
         f"/get {APP_STORE} 302\n"
         f"/app {APP_STORE} 302\n"
+        "# Spanish moved from /es/ to the root: links shared before keep working.\n"
+        "/es / 301\n"
+        "/es/* /:splat 301\n"
     )
     return files
 
